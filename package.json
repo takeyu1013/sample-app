@@ -6,8 +6,7 @@
 		"build": "next build",
 		"db:push": "drizzle-kit push",
 		"dev": "next dev --turbopack",
-		"start": "next start",
-		"upi": "bunx npm-check-updates -i"
+		"start": "next start"
 	},
 	"dependencies": {
 		"@conform-to/react": "^1.8.2",
